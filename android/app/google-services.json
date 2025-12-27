@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "977267296904",
+    "project_id": "baithigiuaky-21f3c",
+    "storage_bucket": "baithigiuaky-21f3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977267296904:android:028753b0d10f4fe079ad3d",
+        "android_client_info": {
+          "package_name": "com.example.baithigiuakyfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWOycdVQ33sApfpXe5ptfD4FFokrWOykM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
